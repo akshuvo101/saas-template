@@ -1,36 +1,239 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NeuroFlow — Modern AI SaaS Dashboard
 
-## Getting Started
+NeuroFlow is a modern and premium AI SaaS dashboard template built with Next.js, Tailwind CSS, Framer Motion, and TypeScript.  
+Designed for startups, AI platforms, SaaS businesses, analytics systems, and modern admin dashboards.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+- ⚡ Built with Next.js 15 App Router
+- 🎨 Modern UI Design
+- 🌙 Dark & Light Mode
+- 📱 Fully Responsive Layout
+- ✨ Smooth Framer Motion Animations
+- 📊 Analytics Dashboard
+- 👥 Customer Management UI
+- 🚀 AI Projects Management
+- 💳 Billing & Subscription Pages
+- ⚙️ Professional Settings Page
+- 🔥 Glassmorphism + Gradient UI
+- 🧩 Reusable Components Architecture
+- 🛠 Clean Folder Structure
+- 🎯 Production Ready UI
+
+---
+
+## 🖼 Preview
+
+### Dashboard
+- Analytics Overview
+- Revenue Statistics
+- AI Workflow Monitoring
+- Activity Feed
+
+### Pages Included
+- Landing Page
+- Login
+- Signup
+- Dashboard
+- Analytics
+- Customers
+- Projects
+- Billing
+- Settings
+
+---
+
+## 🛠 Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide Icons
+- shadcn/ui
+
+---
+
+## 📂 Folder Structure
+
+```bash
+## 📂 Folder Structure
+
+```bash
+app/
+├── (auth)/
+│   ├── login/
+│   └── signup/
+│
+├── (marketing)/
+│   ├── about/
+│   ├── blog/
+│   ├── contact/
+│   ├── features/
+│   └── pricing/
+│
+├── dashboard/
+│   ├── analytics/
+│   ├── billing/
+│   ├── customer/
+│   ├── projects/
+│   ├── settings/
+│   ├── layout.tsx
+│   └── page.tsx
+│
+├── favicon.ico
+├── globals.css
+├── layout.tsx
+└── page.tsx
+
+components/
+├── dashboard/
+├── layout/
+├── marketing/
+├── shared/
+└── ui/
+lib/
+public/
+```
+```
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/yourusername/neuroflow.git
+```
+
+### 2. Navigate to Project
+
+```bash
+cd neuroflow
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🌙 Theme Support
 
-To learn more about Next.js, take a look at the following resources:
+NeuroFlow supports both:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Dark Mode
+- Light Mode
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Theme preference is automatically saved using localStorage.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📱 Responsive Design
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Fully optimized for:
+
+- Mobile Devices
+- Tablets
+- Laptops
+- Desktop Screens
+
+---
+
+## 🎨 UI Highlights
+
+- Premium Glassmorphism Design
+- Gradient Effects
+- Modern SaaS Layout
+- Smooth Micro Interactions
+- Elegant Shadows & Borders
+- Clean Typography
+
+---
+
+## 🔮 Upcoming Features
+
+- Real Charts with Recharts
+- Authentication Integration
+- Team Collaboration
+- AI Assistant Widgets
+- Notifications System
+- Command Menu (⌘K)
+- API Integration
+- CMS Support
+
+---
+
+## 📦 Deployment
+
+The easiest way to deploy the project is using Vercel.
+
+### Deploy on Vercel
+
+```bash
+npm run build
+```
+
+Then deploy using:
+
+- Vercel
+- Netlify
+- Render
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome.
+
+Feel free to fork the project and submit a pull request.
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a star on GitHub.
+
+---
+
+## 👨‍💻 Author
+
+Developed by AK Shuvo
+
+---
+
+## 📧 Contact
+
+For business inquiries or collaborations:
+
+- Email: your@email.com
+- Portfolio: https://yourportfolio.com
+
+---
+
+# NeuroFlow
+Build modern AI products beautifully.
