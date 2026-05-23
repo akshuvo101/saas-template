@@ -13,6 +13,7 @@ import {
   Settings,
   Sparkles,
   X,
+  MessageSquare,
 } from "lucide-react";
 
 const sidebarLinks = [
@@ -20,6 +21,11 @@ const sidebarLinks = [
     name: "Dashboard",
     icon: LayoutDashboard,
     href: "/dashboard",
+  },
+  {
+    name: "AI Assistant",
+    icon: MessageSquare,
+    href: "/dashboard/ai-chat",
   },
   {
     name: "Projects",
@@ -53,10 +59,7 @@ interface SidebarProps {
   setSidebarOpen: (open: boolean) => void;
 }
 
-export default function Sidebar({
-  sidebarOpen,
-  setSidebarOpen,
-}: SidebarProps) {
+export default function Sidebar({ sidebarOpen, setSidebarOpen }: SidebarProps) {
   const pathname = usePathname();
 
   return (
@@ -84,10 +87,7 @@ export default function Sidebar({
             >
               {/* Top */}
               <div className="flex items-center justify-between text-black">
-                <Link
-                  href="/"
-                  className="flex items-center gap-3"
-                >
+                <Link href="/" className="flex items-center gap-3">
                   <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-500 via-fuchsia-500 to-cyan-500">
                     <Sparkles className="h-5 w-5 text-white" />
                   </div>
@@ -97,9 +97,7 @@ export default function Sidebar({
                       NeuroFlow
                     </h1>
 
-                    <p className="text-xs text-gray-500">
-                      AI Dashboard
-                    </p>
+                    <p className="text-xs text-gray-500">AI Dashboard</p>
                   </div>
                 </Link>
 
@@ -142,22 +140,15 @@ export default function Sidebar({
       <aside className="fixed left-0 top-0 hidden h-screen w-[280px] border-r border-black/5 bg-white/70 backdrop-blur-2xl dark:border-white/10 dark:bg-white/[0.03] lg:block">
         {/* Logo */}
         <div className="flex h-20 items-center border-b border-black/5 px-6 dark:border-white/10">
-          <Link
-            href="/"
-            className="flex items-center gap-3"
-          >
+          <Link href="/" className="flex items-center gap-3">
             <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-500 via-fuchsia-500 to-cyan-500">
               <Sparkles className="h-5 w-5 text-white" />
             </div>
 
             <div>
-              <h1 className="text-lg font-black dark:text-white">
-                NeuroFlow
-              </h1>
+              <h1 className="text-lg font-black dark:text-white">NeuroFlow</h1>
 
-              <p className="text-xs text-gray-500">
-                AI Dashboard
-              </p>
+              <p className="text-xs text-gray-500">AI Dashboard</p>
             </div>
           </Link>
         </div>
